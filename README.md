@@ -1,4 +1,4 @@
-# แอปประจำเล่ม · การสอบบัญชีตามมาตรฐาน TSA for LCE
+# แอปประจำเล่ม · การสอบบัญชีตาม TSA for LCE
 
 Auditing under TSA for LCE: Principles, Analysis and Application for Less Complex Entities
 
