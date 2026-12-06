@@ -7,3 +7,5 @@ Auditing under TSA for LCE: Principles, Analysis and Application for Less Comple
 Dr. Wittaya Arunsiripetch and Phongtorn Doungphanya
 
 เว็บ: https://drvitpd.github.io/tsa-lce-textbook/
+
+แต่ละบทใช้รหัสเข้าแอปของตนเอง (รูปแบบ TLNNXXXX) พิมพ์ไว้ที่หน้าเปิดบทของตำรา เนื้อหาแอปเข้ารหัสไว้ในหน้าเว็บ ไม่มีรหัสเก็บในคลังนี้
